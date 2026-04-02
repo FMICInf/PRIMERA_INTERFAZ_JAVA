@@ -1,0 +1,7 @@
+Juan Perez;juan@gmail.com;987654321;Masculino;Chile;Tecnología Música
+Maria Soto;maria.s@outlook.com;912345678;Femenino;Argentina;Deporte Lectura
+Carlos Munoz;car_munoz@uaysen.cl;955544433;Masculino;Chile;Tecnología
+Ana Lopez;ana.lopez@gmail.com;944332211;Femenino;México;Música Lectura
+Diego Rojas;d.rojas@empresa.cl;900112233;Otro;Chile;Deporte Tecnología
+pepe;pepe1@gmail.com;1231233;Masculino;Chile;Música 
+francisco;francisco@gmail.com;12312312;Femenino;Chile;Deporte 
